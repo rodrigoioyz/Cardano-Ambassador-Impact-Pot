@@ -7,7 +7,7 @@ Documentation, deliverables and evidence of Cardano Ambassador Impact Pot projec
 | Year | Project | Documentation |
 | --- | --- | --- |
 | 2025 | Mapping Blockchain Communities in Chile | [Project README](2025-Mapping-Blockchain-Communities/README.md) |
-| 2026 | Nonprofit Organization - collaborative Impact Pot project by Gonzalo Campos and Rodrigo Oyarzun | [Project README](2026-Nonprofit-Organization/README.md) |
+| 2026 | Fundación para la Innovación Digital Soberana - collaborative Impact Pot project by Gonzalo Campos and Rodrigo Oyarzun | [Project README](2026-Nonprofit-Organization/README.md) · [Final report](2026-Nonprofit-Organization/Final-Project-Report.md) |
 
 ## 2025 source and history
 
