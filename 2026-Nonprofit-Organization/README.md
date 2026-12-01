@@ -6,6 +6,8 @@ This directory is for the collaborative Impact Pot project by Gonzalo Campos and
 **Organization:** Fundación para la Innovación Digital Soberana
 **Reporting date:** December 1, 2026
 
+**Official website:** [digitalsoberana.org](https://digitalsoberana.org)
+
 ## Final project report
 
 The [Final Project Report](Final-Project-Report.md) documents the original objectives, legal and governance documentation, public launch, municipal submission, milestone status and administrative continuity.

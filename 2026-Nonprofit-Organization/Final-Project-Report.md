@@ -5,6 +5,8 @@
 **Organization:** Fundación para la Innovación Digital Soberana
 **Reporting date:** December 1, 2026
 
+**Official website:** [digitalsoberana.org](https://digitalsoberana.org)
+
 ## 1. Original Proposal and Objectives
 
 The original proposal was a collaborative initiative between two Cardano Ambassadors in Chile, aimed at establishing a non-profit organization to promote education, technological adoption, decentralized governance, and institutional collaboration within the Cardano and Midnight ecosystems.
